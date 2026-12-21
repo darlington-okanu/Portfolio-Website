@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="Portfolio.css">
+    <script src="Portfolio.js" defer></script> <!-- JavaScript for tabs functionality -->
+</head>
+<body>
+
+    <!-- Navigation Links -->
+    <nav>
+        <ul>
+            <li><a href="Profile.html">Home</a></li> <!-- Link back to About Me page -->
+            <li><a href="Project.html">Project</a></li> <!-- Link to projects section -->
+        </ul>
+    </nav>
+
+    <!-- Main Content Section -->
+    <div class="container">
+        <!-- Profile Image (Positioned to top right) -->
+        <section class="profile">
+            <img src="PPP.jpeg" alt="Profile Photo">
+            <h1>Welcome to my Portfolio!</h1>
+        </section>
+
+        <!-- Tab Navigation -->
+        <div class="tabs">
+            <ul class="tab-links">
+                <li class="active" data-tab="about">Introduction/About Me</li>
+                <li data-tab="experience">Experience</li>
+                <li data-tab="education">Education</li>
+                <li data-tab="hobbies">Interests & Hobbies</li>
+                <li data-tab="contact">Contact</li>
+            </ul>
+        </div>
+
+        <!-- Tab Content -->
+        <div class="tab-content">
+            <!-- Introduction/About Me Tab -->
+            <div class="tab" id="about">
+                <h2>1. Introduction/About Me</h2>
+                <ul>
+                    <li><strong>Onyekachi Okanu Darlington. (Software Engineering):</strong> I’m a software engineering student at the University of Hertfordshire.</li>
+                    <li><strong>My career goals:</strong> I am passionate about developing innovative software solutions and targeting a summer internship to gain industry experience.</li>
+                </ul>
+            </div>
+
+            <!-- Experience Tab -->
+            <div class="tab" id="experience">
+                <h2>2. Experience</h2>
+                <ul>
+                    <li><strong>Role:</strong> Student Guide at Hertfordshire International College
+                        <ul>
+                            <li><strong>Responsibilities:</strong> Assisted new students with orientation, guided them through academic programs, and supported international students in adapting to life in the UK.</li>
+                            <li><strong>Key achievements:</strong> Organized multiple campus events and was commended for providing clear guidance and helpful support to new students.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Education Tab -->
+            <div class="tab" id="education">
+                <h2>3. Education</h2>
+                <ul>
+                    <li><strong>Current Program:</strong> Software Engineering at the University of Hertfordshire</li>
+                    <li><strong>Relevant Coursework:</strong> Data Structures, Software Development, Algorithms</li>
+                </ul>
+            </div>
+
+            <!-- Interests & Hobbies Tab -->
+            <div class="tab" id="hobbies">
+                <h2>4. Interests & Hobbies</h2>
+                <ul>
+                    <li>Football - Passionate about playing and watching football.</li>
+                    <li>Scrabble - I love playing Scrabble as a way to sharpen my mind and improve my vocabulary.</li>
+                    <li>Content Creation - I enjoy creating tutorials and sharing my programming knowledge through blogs and videos.</li>
+                    <li>Cooking - Experimenting with different recipes is one of my hobbies, as I love exploring new cuisines.</li>
+                </ul>
+            </div>
+
+            <!-- Contact Information Tab -->
+            <div class="tab" id="contact">
+                <h2>5. Contact Information</h2>
+                <ul>
+                    <li><strong>Email:</strong> <a href="mailto:Darlington.spunky@gmail.com">Darlington.spunky@gmail.com</a></li>
+                    <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/ood" target="_blank">LinkedIn Profile</a></li>
+                    
+                    <li><strong>CV:</strong> <a href="CV.pdf" target="_blank">Download my CV</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>Designed by <a href="Profile.html">Onyekachi Okanu</a></p>
+    </footer>
+
+</body>
+</html>
